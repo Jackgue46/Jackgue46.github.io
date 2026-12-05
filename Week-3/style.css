@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: aqua;
+    font-size: 100px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h2{
+    color: blue;
+    font-size: 70px;
+    font-family: cursive;
+}
+h3{
+    color: blueviolet;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h4{
+    color: antiquewhite;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h5{
+    color: red;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+h6{
+    color: black;
+    font-size: 12px;
+    font-style: italic;
+    font-family: monospace;
+    background-color: blanchedalmond;
+}
