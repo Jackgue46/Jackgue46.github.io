@@ -1,28 +1,65 @@
 body {
-    background: azure;
+    background: white;
     color: black;
-    font-family: "google"
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .site-header{
-    background: greenyellow;
+    background:grey;
 }
 
-.container {
-
+h1, h2 {
+    font-family: cursive;
 }
 
 .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: right;
+    padding: 30px;
+}
 
+.com-370 {
+     font-size: 20px;
+    color: black;
 }
 
 .nav-links {
-
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.logo {
+.nav-links a {
+    color: black;
+}
 
+.title {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 60px 0;
 }
 
 
+.title p {
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+    font-family: cursive;
+}
 
+.weeks {
+    gap: 30px;
+    background-color: gray;
+}
+
+.week {
+    padding: 30px 20px;
+    color: black;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+}
