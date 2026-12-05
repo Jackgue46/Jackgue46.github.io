@@ -1,0 +1,16 @@
+body{
+  background-color: black;
+}
+h1{
+  background-color: brown;
+  color: beige;
+  font-size: 80px;
+  font-family: sans-serif;
+}
+
+img{
+  height: 200px;
+  display: inline-block;
+}
+
+
