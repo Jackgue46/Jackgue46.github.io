@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    font-size: 100px;
+
+}
+
+img {
+    max-inline-size: 100%;
+    display: block;
+}
+
+footer {
+    text-align: center;
+}
