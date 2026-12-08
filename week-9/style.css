@@ -1,0 +1,18 @@
+h1{
+    font-size: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(red, white);
+    text-align: center;
+}
+body{
+    background: linear-gradient(red, white);
+    background-image: url(d7qxuvc-31214c06-edc3-4a06-819e-f9e7ceac4cb1.gif);
+}
+
+footer{
+    text-align: center;
+    background-color: black;
+    margin: 20px;
+    color: red;
+}
+
