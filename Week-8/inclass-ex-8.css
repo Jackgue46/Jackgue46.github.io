@@ -1,0 +1,73 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    text-align: center;
+    font-size: 100px;
+}
+
+button {
+    display: block;
+    width: 200px;
+    height: 75px;
+}
+
+button.btn-future {
+    color: rgb(34, 115, 255);
+    background-color: rgb(255, 179, 0);
+    margin: 20px;
+    transition-property: background-color, margin;
+    transition-duration: 3s;
+    transition-delay: 1.5s;
+}
+
+button.btn-future:hover {
+    background-color: black;
+    margin: 40px;
+    color: blueviolet;
+    
+}
+
+button.btn-present {
+    background-color: rgb(63, 126, 182);
+    color: azure;
+    letter-spacing: 5px;
+    font-size: 16px;
+    transition-property: color, letter-spacing, font-size;
+    transition-duration: 2.5s;
+}
+
+button.btn-present:hover {
+    color: red;
+    letter-spacing: 20px;
+    font-size: 75px;
+    transition-delay: 2s;
+}
+
+span {
+    display: none;
+    transition-delay: 2s;
+}
+
+button.btn-present:hover span{
+    display: inline;
+}
+
+
+button.btn-past {
+    margin: 20px;
+    width: 200px;
+    height: 75px;
+    padding: 20px;
+    transition-property: width, height, padding;
+    transition-duration: 5s;
+    transition-timing-function: ease-in-out;
+}
+
+button.btn-past:hover {
+    width: 600px;
+    height: 225px;
+    padding: 50px;
+}
+
+
+
