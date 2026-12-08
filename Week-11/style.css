@@ -1,0 +1,78 @@
+h1 {
+    font-size: 100px;
+    color: yellow;
+    background-color: magenta;
+}
+
+body{
+    background-color: black;
+    color: azure;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+
+.Building{
+    display: none;
+}
+.Drawing {
+    display: none;
+}
+
+.Flowers {
+    display: none;
+}
+
+@media all and (max-width: 800px) {
+    body{
+        font-size: 24px;
+        background-color: beige;
+    }
+    .Flowers {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+    }
+    .Drawing{
+        display: none;
+    }
+    .Building{
+        display: none;
+    }
+}
+
+@media all and (max-width: 950px) {
+    body{
+        font-size: 24px;
+        background-color: beige;
+    }
+    .Flowers{
+        display: none;
+    }
+    .Drawing{
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+    }
+    .Building{
+        display: none;
+    }
+}
+
+
+@media all and (min-width: 1080px){
+    body{
+        font-size: 32px;
+        background-color: brown;
+    }
+    .Flowers{
+        display: none;
+    }
+    .Drawing{
+        display: none;
+    }
+    .Building{
+        display: block;
+        width: 100vw;
+        height: 100vh;
+    }
+}
