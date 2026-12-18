@@ -1,0 +1,125 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{--bg: black;--panel:black;--ink:white;--muted: grey;--line:#30302d;--accent: red;--serif:Georgia,'Times New Roman',serif}
+
+*{box-sizing:border-box}
+body
+{ margin:0;background:
+    var(--bg);color:
+    var(--ink);
+    font-family:Manrope,Arial,sans-serif}
+
+a{color:inherit;text-decoration:none}
+
+.topline
+    {
+        height:28px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        background:#b7a27e;color:#111;
+        font:10px 'DM Mono',monospace;letter-spacing:1.5px
+    } 
+
+.site-header
+    {height:82px;padding:0 5.5%;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        border-bottom:1px solid var(--line)
+    }
+
+.wordmark 
+    {font-size:25px;
+        font-weight:800;
+        letter-spacing:-2px
+    }
+
+ .site-header nav {display:flex;gap:35px}
+
+.bag{font:10px 'DM Mono';letter-spacing:1.2px;color:#aaa;transition:.2s}
+.bag{color:var(--ink)}
+.bag i{font-style:normal;border:1px solid #555;border-radius:50%;padding:4px 6px;margin-left:7px}
+ 
+.hero{min-height:660px;display:grid;grid-template-columns:1fr 1fr;padding:70px 8% 52px;overflow:hidden}
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;position:relative;z-index:2}
+.hero-desc{max-width:390px;color:#aaa;font-size:14px;line-height:1.9;margin:0 0 35px}
+.hero h1 em, .inner-page h1 em, .about-text h2 em{font-family:var(--serif);font-weight:400;letter-spacing:-5px}
+   
+.inner-page h1{font-size:clamp(56px,7.4vw,105px);line-height:.91;letter-spacing:-6px;margin:0 0 30px;font-weight:800}
+.inner-page{padding:85px 8% 110px;min-height:650px}.inner-page>.eyebrow{margin-bottom:25px} 
+
+.button{display:inline-flex;align-items:center;justify-content:space-between;gap:45px;padding:17px 20px;background:var(--ink);color:#111;font:10px 'DM Mono';letter-spacing:1px;border:0;cursor:pointer;transition:.2s}
+.button:hover{background:var(--accent)}
+.button span{font-size:17px}
+
+.manifesto{padding:90px 12%;background:#151513;display:grid;grid-template-columns:.7fr 1.3fr;gap:70px;align-items:center}
+.manifesto h2, .about-text h2{font-size:48px;line-height:1;letter-spacing:-2.5px;margin:0}
+   
+.image-stone{background-color: grey;}
+.image-oxblood{background-color: red;}
+.image-olive{background-color: olive;} 
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product-image{height:350px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-info{display:flex;justify-content:space-between;padding:18px 2px 0}
+.product-info h3{font-size:11px;letter-spacing:1px;margin:0 0 7px}
+.product-info p{font-size:11px;color:#888;margin:0}
+.product-info strong{font:12px 'DM Mono'}  
+    
+footer{border-top:1px solid var(--line);padding:45px 8% 25px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;align-items:center}
+footer>p{color:#777;font:9px 'DM Mono';letter-spacing:1.5px;text-align:center}
+footer>div{display:flex;justify-content:flex-end;gap:20px}
+footer>div a,footer small{font:9px 'DM Mono';color:#888;letter-spacing:.7px}
+footer small{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+   
+.page-title-row{display:flex;align-items:flex-end;justify-content:space-between}
+.page-title-row h1{font-size:76px;margin-bottom:10px}
+.page-title-row span{font:10px 'DM Mono';color:#888;margin-bottom:18px;letter-spacing:1px}    
+
+.intro{color:#aaa;font-size:14px;line-height:1.9;max-width:510px;margin:18px 0 45px}
+
+.shop-grid{grid-template-columns:repeat(2,1fr);gap:45px 20px}
+.shop-grid .product-image{height:430px}      
+       
+.contact-form label{display:block;font:9px 'DM Mono';letter-spacing:1.5px;color:#aaa}
+.contact-form{display:flex;flex-direction:column;gap:25px}
+.contact-form input,.contact-form textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid #555;color:white;padding:14px 0;font:11px 'DM Mono';outline:0;resize:vertical}
+.contact-form .button{align-self:flex-start}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:10%;margin-top:60px}
+    
+.about-page h1, .contact-page h1{font-size:82px}       
+.about-text{max-width:650px;margin-left:25%}.about-text h2{margin-bottom:30px}
+.about-text p{font-size:14px;line-height:2;color:#aaa}       
+        
+@media
+(max-width:760px)
+{.site-header{height:68px;padding:0 5%}
+
+.site-header nav{display:none}
+
+.hero{grid-template-columns:1fr;padding:65px 7% 30px}
+.hero h1{font-size:66px;letter-spacing:-4px}
+
+.product-grid{grid-template-columns:1fr 1fr;gap:28px 12px}
+.product-image{height:230px}
+.product-info{gap:8px}
+.product-info h3{font-size:9px}
+.product-info p{font-size:9px}
+.product-info strong{font-size:10px}
+.product-image{height:250px}
+
+.manifesto{grid-template-columns:1fr;padding:70px 8%;gap:40px}
+
+footer{grid-template-columns:1fr 1fr;padding:35px 6%}
+footer>p{text-align:right}footer>div{grid-column:1/-1;justify-content:flex-start;flex-wrap:wrap}
+
+.inner-page{padding:65px 6% 80px}
+
+.page-title-row{display:block}
+.page-title-row h1{font-size:58px}
+
+.shop-grid{gap:30px 12px}
+.contact-layout{grid-template-columns:1fr;gap:25px}
+    }
